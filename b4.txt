@@ -1,0 +1,4 @@
+Tiêu chí	                                Giải pháp 1 (OR)	                                                                             Giải pháp 2 (IN)
+Mức độ code sạch	    Thấp: Code bị dài dòng, lặp lại tên cột nhiều lần gây rối mắt	                                Cao: Rất gọn gàng, nhìn vào thấy ngay danh sách các giá trị cần lọc
+Khả năng mở rộng 	    Kém: Câu lệnh sẽ cực kỳ dài, khó bảo trì và dễ sai sót khi copy-paste	                        Tốt: Chỉ cần thêm giá trị vào trong ngoặc đơn, cấu trúc câu lệnh không đổi
+Hiệu năng biên dịch 	Trung bình: Engine phải phân tích cây logic phức tạp hơn khi có nhiều OR	                    Tốt: SQL Engine tối ưu IN thành một dạng bảng tạm hoặc sử dụng thuật toán tìm kiếm hiệu quả hơn 
